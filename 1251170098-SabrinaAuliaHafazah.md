@@ -3,8 +3,8 @@
 | date | 2026-12-24T09:00:00+07:00 |
 | title |CSS multiple backgrounds, size, origin, clip |
 | group | 3C |
-| sorts | 1 |
-| terms | "programing" |
+| sorts | 6 |
+| terms |  programming |
 | owner | Sabrina Aulia Hafazah |
 | description | Penjelasan CSS |
 
